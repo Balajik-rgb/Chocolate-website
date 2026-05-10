@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Web</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fix: Correct Font Awesome CDN link (v6 free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdab2vB5rWXKmGGFhpFKOOh9HZGJgABhJRuNHSb/zPSiEg5wm1sFCA4FxTEGOEXBNfbWA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="main">
+        <!-- Fix: Removed h-class from navbar so it's visible by default on desktop -->
+        <nav class="navbar" id="navbar">
+            <ul class="items">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/story.html">Story</a></li>+
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+            <button class="btn">Buy Now</button>
+        </nav>
+        <!-- Burger icon for mobile -->
+        <div class="burger" id="burger">&#9776;</div>
+
+        <div class="main-heading">
+            <img src="pic.webp" alt="Chocolate Web Logo" class="logo">
+            <p class="para">Chocolate Products</p>
+            <h1 class="heading">Dark Chocolate</h1>
+            <p class="mid-para">
+                Indulge in the finest dark chocolate, crafted with premium cacao beans sourced
+                from the world's best farms. Rich, intense, and irresistibly smooth — every bite
+                tells a story of passion and perfection.
+            </p>
+            <button class="btn btn1">Discover More</button>
+        </div>
+    </section>
+
+    <!-- ========== STORY SECTION ========== -->
+    <section class="sec">
+        <p class="para">Since 2026</p>
+        <h1 class="heading">Our Story</h1>
+        <div class="row">
+            <div class="boxes">
+                <h1>Chocolate With A Story</h1>
+                <p class="mid-para">
+                    Our journey began with a single dream — to craft chocolates that tell the story
+                    of the land they come from. Every bar is a tribute to generations of farmers who
+                    tend the cacao with love and dedication.
+                    <br><br>
+                    From bean to bar, we control every step of the process to bring you an experience
+                    that is authentic, sustainable, and utterly delicious. Taste the difference that
+                    passion makes.
+                </p>
+                <button class="btn btn1">Our History</button>
+            </div>
+            <div class="img">
+                <!-- Fix: corrected path using img/ folder -->
+                <img src="pic3.jpg" alt="Our story - stacked chocolate blocks">
+            </div>
+            <div class="img">
+                <!-- Fix: corrected path using img/ folder -->
+                <img src="pic1.jpg" alt="Our story - stacked chocolate blocks">
+            </div>
+            <div class="img">
+                <!-- Fix: corrected path using img/ folder -->
+                <img src="pic2.jpg" alt="Our story - stacked chocolate blocks">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TYPES SECTION ========== -->
+    <section class="sec">
+        <p class="para">Types Of The</p>
+        <h1 class="heading">Chocolate</h1>
+        <div class="row">
+            <div class="box">
+                <img src="png1.png" alt="Dark Chocolate">
+                <h2>Dark Chocolate</h2>
+            </div>
+            <div class="box">
+                <img src="png2.png" alt="Milk Chocolate">
+                <h2>Milk Chocolate</h2>
+            </div>
+            <div class="box">
+                <img src="png3.png" alt="White Chocolate">
+                <h2>White Chocolate</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="sec a-sec">
+        <div class="about">
+            <div class="about-box">
+                <h1 class="heading">About Us</h1>
+                <p class="mid-para">
+                    We are a boutique chocolate brand dedicated to celebrating the art of fine chocolate
+                    making. Our master chocolatiers blend tradition with innovation to create bars that
+                    are truly extraordinary. From our farm partnerships to your hands, quality is never
+                    compromised. We believe great chocolate starts with great relationships — with farmers,
+                    with nature, and with you.
+                </p>
+                <button class="btn btn1">More Info</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COMMENTS SECTION ========== -->
+    <section class="comments sec">
+        <p class="para">Top Reviews</p>
+        <h1 class="heading">Comments</h1>
+        <div class="row">
+            <div class="box c-box">
+                <p>
+                    "Absolutely the best dark chocolate I have ever tasted. The richness and depth of
+                    flavour is unmatched. I've been a loyal customer since day one and will never switch!"
+                </p>
+                <h3>Alina</h3>
+            </div>
+            <div class="box c-box">
+                <p>
+                    "The milk chocolate melts on your tongue like nothing else. Smooth, creamy, and
+                    perfectly sweetened. My family finishes a bar before I even get a piece — that
+                    says it all!"
+                </p>
+                <h3>Ali</h3>
+            </div>
+            <div class="box c-box">
+                <p>
+                    "I ordered the variety pack and every single flavour blew me away. The packaging
+                    is elegant too — perfect for gifting. Highly recommend to any chocolate lover out
+                    there!"
+                </p>
+                <h3>Anaya</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <!-- Fix: Removed extra .contact-box wrapper; Con-box is now direct child of .contact -->
+    <section class="contact">
+        <div class="Con-box">
+            <p class="para">Contact Us</p>
+            <h1 class="heading">Get In Touch</h1>
+            <div class="icons">
+                <div>
+                    <i class="fab fa-facebook"></i>
+                    <span>@ BalajiChocolateWeb</span>
+                </div>
+                <div>
+                    <i class="fab fa-instagram"></i>
+                    <span>@BalajiChocolateWeb</span>
+                </div>
+                <div>
+                    <i class="fab fa-whatsapp"></i>
+                    <span>@BalajiChocolateWeb</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>

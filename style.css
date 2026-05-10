@@ -1,0 +1,492 @@
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Gabarito&family=Ubuntu&family=Poppins&display=swap');
+
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.4s ease;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+/* ========== HERO / MAIN SECTION ========== */
+.main {
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(
+        rgba(4, 3, 3, 0.65),
+        rgba(0, 0, 0, 0.4)
+    ), url(img/pic.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative; /* Fix: needed for burger absolute positioning */
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    padding: 0 5%;
+    /* Fix: removed h-class default hiding; navbar visible by default */
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar li {
+    display: inline;
+    padding: 0 15px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 20px;
+    padding: 4px;
+    letter-spacing: 0.5px;
+}
+
+.navbar li a:hover {
+    color: #C19A6B;
+}
+
+/* ========== BURGER ICON (mobile only) ========== */
+.burger {
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 5%;
+    cursor: pointer;
+    font-size: 33px;
+    color: antiquewhite;
+    z-index: 200;
+}
+
+/* ========== BUTTONS ========== */
+.btn {
+    padding: 12px 35px;
+    background-color: chocolate;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Ubuntu', sans-serif;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    background-color: #9c8c7a;
+    color: #1a1a1a;
+}
+
+/* ========== HERO TEXT ========== */
+.main-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    width: 45%;
+    margin: auto;
+    text-align: center;
+    height: calc(100vh - 100px); /* fills remaining hero below navbar */
+}
+
+.para {
+    color: #C19A6B;
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.heading {
+    color: #ff6b00;
+    font-size: 75px;
+    font-family: 'Courgette', cursive;
+    line-height: 1.1;
+}
+
+.mid-para {
+    font-size: 13px;
+    color: #b0a090;
+    padding: 3% 0;
+    line-height: 1.7;
+}
+
+.btn1 {
+    border-radius: 25px;
+    letter-spacing: 1px;
+    margin-top: 2%;
+}
+
+/* ========== GENERAL SECTION ========== */
+.sec {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 5% 0;
+}
+
+.sec .heading {
+    color: rgb(92, 44, 10);
+    font-size: 50px;
+}
+
+.sec .para {
+    color: #9c8c7a;
+    margin-bottom: 5px;
+}
+
+/* ========== STORY ROW ========== */
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3% 0;
+    gap: 30px;
+}
+
+.img {
+    width: 40%;
+}
+
+.img img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+/* Fix: was .row img which conflicts with box images */
+.boxes {
+    width: 40%;
+    text-align: left;
+}
+
+.boxes h1 {
+    color: rgb(57, 36, 36);
+    font-size: 28px;
+    margin-bottom: 12px;
+    font-family: 'Gabarito', sans-serif;
+}
+
+.boxes .mid-para {
+    color: #6b5b4e;
+}
+
+/* ========== TYPES / BOX CARDS ========== */
+.box {
+    flex-basis: 18%;
+    margin: 0 15px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    overflow: hidden;
+}
+
+.box img {
+    width: 100%;
+    display: block;
+}
+
+.box h2 {
+    background-color: #3d1f0a;
+    color: white;
+    padding: 14px 0;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+/* ========== ABOUT SECTION ========== */
+.about {
+    background: url(img/pic1.jpg) no-repeat center center / cover;
+    height: 45vh;
+    margin-bottom: 5%;
+    position: relative;
+}
+
+.about-box {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); /* Fix: properly centers vertically */
+    width: 50%;
+    left: 25%;
+    padding: 20px 24px;
+    background-color: whitesmoke;
+    text-align: left;
+}
+
+.about-box .heading {
+    color: rgb(92, 44, 10);
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.about-box .mid-para {
+    color: #4a3728;
+    font-size: 13px;
+}
+
+/* ========== COMMENTS SECTION ========== */
+/* Fix: comments should not override .sec width; keep inline */
+.comments {
+    width: 80%;
+}
+
+.c-box {
+    /* Fix: background uses pic.webp with overlay for readability */
+    background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)),
+                url(img/pic.webp) center/cover no-repeat;
+    color: whitesmoke;
+    font-size: 13px;
+    text-align: left;
+    flex-basis: 28%;
+}
+
+.c-box p {
+    padding: 20px 14px;
+    line-height: 1.65;
+    font-style: italic;
+    color: #e0d5c8;
+}
+
+.c-box h3 {
+    color: #3d1f0a;
+    background-color: white;
+    padding: 8px 14px;
+    font-size: 18px;
+}
+
+/* ========== CONTACT SECTION ========== */
+/* Fix: contact is now a standalone section, not nested in .sec */
+.contact {
+    background: url(img/pic2.jpg) no-repeat center center / cover;
+    width: 100%;
+    height: 55vh;
+    padding: 0;
+    margin-top: 8%;
+    position: relative;
+}
+
+.Con-box {
+    background-color: #3d1f0a;
+    position: absolute;
+    width: 50%;
+    height: auto;
+    padding: 35px 20px;
+    top: -80px; /* Fix: pulls box up over background image */
+    left: 25%;
+    text-align: center;
+}
+
+.Con-box .heading {
+    color: white;
+    font-size: 40px;
+}
+
+.Con-box .para {
+    color: #C19A6B;
+    margin-bottom: 4px;
+}
+
+.Con-box .icons {
+    color: #9c8c7a;
+    margin-top: 6%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icons div {
+    padding: 0 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.icons i {
+    display: block;
+    padding: 12px 0;
+    font-size: 26px;
+    transition: color 0.3s ease;
+}
+
+.icons span {
+    font-size: 12px;
+    display: block;
+}
+
+.icons div:hover {
+    color: white;
+}
+
+/* ========================================
+   RESPONSIVE — TABLET (≤ 1072px)
+   ======================================== */
+@media only screen and (max-width: 1072px) {
+    .about-box {
+        width: 65%;
+        left: 17.5%;
+    }
+}
+
+/* ========================================
+   RESPONSIVE — MOBILE (≤ 820px)
+   ======================================== */
+@media only screen and (max-width: 820px) {
+
+    /* Show burger icon */
+    .burger {
+        display: block;
+    }
+
+    /* Navbar becomes a slide-in panel */
+    .navbar {
+        position: fixed; /* Fix: fixed so it overlays content */
+        height: 100vh;
+        width: 220px;
+        top: 0;
+        right: -220px; /* Fix: start off-screen, not visible by default */
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 0 30px;
+        background-color: rgba(10, 5, 0, 0.97);
+        z-index: 100;
+        transition: right 0.4s ease;
+    }
+
+    /* Fix: .open class slides panel in (replaces h-class toggling height) */
+    .navbar.open {
+        right: 0;
+    }
+
+    .navbar ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .navbar li {
+        display: block;
+        padding: 0;
+    }
+
+    .navbar li a {
+        display: block;
+        padding: 12px 0;
+        font-size: 20px;
+        color: #ddd;
+    }
+
+    .navbar .btn {
+        padding: 12px 24px;
+    }
+
+    /* Hero */
+    .main-heading {
+        width: 70%;
+        height: calc(100vh - 100px);
+    }
+
+    .heading {
+        font-size: 60px;
+    }
+
+    /* Story/Types rows stack vertically */
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boxes,
+    .img {
+        width: 85%;
+    }
+
+    .box {
+        flex-basis: auto;
+        width: 65%;
+        margin: 10px 0;
+    }
+
+    /* Comments */
+    .comments {
+        width: 65%;
+        margin: 4% auto;
+    }
+
+    .c-box {
+        width: 100%;
+        flex-basis: auto;
+        margin-bottom: 16px;
+    }
+
+    /* About */
+    .about-box {
+        width: 76%;
+        left: 12%;
+    }
+
+    /* Contact */
+    .Con-box {
+        width: 78%;
+        left: 11%;
+        top: -60px;
+    }
+
+    .contact {
+        height: 55vh;
+    }
+}
+
+/* ========================================
+   RESPONSIVE — SMALL MOBILE (≤ 500px)
+   ======================================== */
+@media only screen and (max-width: 500px) {
+
+    .main-heading {
+        width: 88%;
+    }
+
+    .heading {
+        font-size: 48px;
+    }
+
+    .mid-para {
+        font-size: 12px;
+    }
+
+    .box {
+        width: 85%;
+    }
+
+    .comments {
+        width: 90%;
+        margin: 10% auto;
+    }
+
+    .about-box {
+        width: 90%;
+        left: 5%;
+    }
+
+    .Con-box {
+        width: 90%;
+        left: 5%;
+        top: -40px;
+    }
+
+    .icons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
